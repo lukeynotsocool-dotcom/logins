@@ -1,0 +1,13 @@
+{
+  "users": [
+    { "username": "admin1", "password": "lukeyadminnhs", "role": "admin" },
+    { "username": "doctor1", "password": "doc1ass2", "role": "doctor" },
+    { "username": "doctor2", "password": "doc1009", "role": "doctor" },
+    { "username": "nurse1", "password": "nurse1sh22", "role": "nurse" },
+    { "username": "nurse2", "password": "nurs3ee3ss", "role": "nurse" },
+
+    { "username": "staff1", "password": "st4ff1ss", "role": "staff" },
+    { "username": "staff2", "password": "st4ff23s", "role": "staff" }
+    // add up to 20+ easily
+  ]
+}
