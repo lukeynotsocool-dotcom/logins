@@ -1,0 +1,22 @@
+{
+  "resus":[
+    {"id":1,"patient":null},
+    {"id":2,"patient":"John"},
+    {"id":3,"patient":null},
+    {"id":4,"patient":null}
+  ],
+  "raft":[
+    {"id":1,"patient":"Jane"},
+    {"id":2,"patient":null}
+  ],
+  "majors":[
+    {"id":1,"patient":null},
+    {"id":2,"patient":"Alan"},
+    {"id":3,"patient":null},
+    {"id":4,"patient":null},
+    {"id":5,"patient":null},
+    {"id":6,"patient":"Lucy"},
+    {"id":7,"patient":null},
+    {"id":8,"patient":null}
+  ]
+}
